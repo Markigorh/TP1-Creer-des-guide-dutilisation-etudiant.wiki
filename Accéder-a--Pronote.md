@@ -5,17 +5,18 @@ Welcome to the TP1-Creer-des-guide-dutilisation-etudiant wiki!
 1. Verifier que l'ordinateur est branche a la prise de courant .
 2. Appuyer sur le bouton "power"
 
-OIP.jpg
+![OIP](https://github.com/user-attachments/assets/457380d0-9c5a-4b52-b40a-08ef13cac617)
 
     3. Varifier que la cable RJ-45 est branche 
-![image du cable RJ 45](assets/img/img_2363.jpg)
+
+![img_2363](https://github.com/user-attachments/assets/f3c07858-d039-415d-a81c-30f26a5a2a18)
 
 ## Etape 2 : Se connecter à l'ordinateur 
 1.Utiliser les identifiant fournis parour vour connecter
 ## Etape 3 : Acceder a un navigateur web 
 1.Appuyer sur la "touche clavier windows "
 
-![image de la touche windows](assets/img/Images%20.jpg)
+![Images ](https://github.com/user-attachments/assets/d90c8123-eeb6-4be7-97d2-dd8e08778784)
 
 2.Taper au clavier "Google Chrome"
 3.Appuyer la touche "Entre"
@@ -23,16 +24,19 @@ OIP.jpg
 ## Etape 4 : Aller sur la platforme Atrium 
 1. Dans la bare de recherche taper Atrium 
 
-![image](assets/img/Capture%20d’écran_18-11-2024_233719_newtab.jpeg)
+![Capture d’écran_18-11-2024_233719_newtab](https://github.com/user-attachments/assets/3ef8e3c6-37e9-4c0b-835f-0369113c6beb)
 
 2. Clique sur le premier lien.
 
 ## Etape 5 : Acceder a Pronote 
 1.Clique sur ouvrir une sesson 
 
-![image](assets/img/Capture%20d’écran_18-11-2024_234250_www.atrium-sud.fr.jpeg)
+![Capture d’écran_18-11-2024_234250_www atrium-sud fr](https://github.com/user-attachments/assets/0ca4d1b4-f0f1-4a88-a41a-2f63df4b5f49)
+
 
 2. Reseigner vos indentification 
 3. Clique sur bouton "Tous voir "
 
-![image](/assets/img/pronote-screen1.webp)
+![pronote-screen1](https://github.com/user-attachments/assets/c6242105-8204-449f-8f3a-a7c57202961e)
+
+
