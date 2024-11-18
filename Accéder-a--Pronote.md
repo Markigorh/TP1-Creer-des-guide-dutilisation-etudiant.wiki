@@ -5,7 +5,7 @@ Welcome to the TP1-Creer-des-guide-dutilisation-etudiant wiki!
 1. Verifier que l'ordinateur est branche a la prise de courant .
 2. Appuyer sur le bouton "power"
 
-img/OIP.jpg
+OIP.jpg
 
     3. Varifier que la cable RJ-45 est branche 
 ![image du cable RJ 45](assets/img/img_2363.jpg)
