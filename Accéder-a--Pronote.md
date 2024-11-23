@@ -38,7 +38,7 @@
 
 ![pronote-screen1](https://github.com/user-attachments/assets/c6242105-8204-449f-8f3a-a7c57202961e)
 
-4. Et voila on a accéder notre plat de temps 
+4. Et voila on accéder au notre plat de temps 
 
 ![image1](https://github.com/user-attachments/assets/bdbea3f9-39a3-475f-b723-1156851b24b4)
 
