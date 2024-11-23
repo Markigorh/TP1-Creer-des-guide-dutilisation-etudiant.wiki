@@ -1,6 +1,6 @@
 
 # Tuto accéder a l'emploi du temps Pronote 
-## Etape 1 : Allumer l'ordinateur 
+## Étape 1 : Allumer l'ordinateur 
 1. Vérifier que l'ordinateur est branche a la prise de courant .
 2. Appuyer sur le bouton "power"
 
@@ -10,9 +10,9 @@
 
 ![img_2363](https://github.com/user-attachments/assets/f3c07858-d039-415d-a81c-30f26a5a2a18)
 
-## Etape 2 : Se connecter à l'ordinateur 
-1.Utiliser les identifiant fournis parour vous connecter
-## Etape 3 : Accéder a un navigateur web 
+## Étape 2 : Se connecter à l'ordinateur 
+1.Utiliser les identifiant fournis pour vous connecter
+## Étape 3 : Accéder a un navigateur web 
 1.Appuyer sur la "touche clavier Windows "
 
 ![Images ](https://github.com/user-attachments/assets/d90c8123-eeb6-4be7-97d2-dd8e08778784)
@@ -20,25 +20,28 @@
 2.Taper au clavier "Google Chrome"
 3.Appuyer la touche "Entre"
 
-## Etape 4 : Aller sur la plateforme Atrium 
+## Étape 4 : Aller sur la plateforme Atrium 
 1. Dans la barre de recherche taper Atrium 
 
 ![Capture d’écran_18-11-2024_233719_newtab](https://github.com/user-attachments/assets/3ef8e3c6-37e9-4c0b-835f-0369113c6beb)
 
 2. Clique sur le premier lien.
 
-## Etape 5 : Accéder a Pronote 
+## Étape 5 : Accéder a Pronote 
 1.Clique sur ouvrir une session 
 
 ![Capture d’écran_18-11-2024_234250_www atrium-sud fr](https://github.com/user-attachments/assets/0ca4d1b4-f0f1-4a88-a41a-2f63df4b5f49)
 
 
 2. Renseigner vos indentification 
-3. Clique sur bouton "Tous voir "
+3. Clique sur bouton "Pronote "
+
 
 ![pronote-screen1](https://github.com/user-attachments/assets/c6242105-8204-449f-8f3a-a7c57202961e)
 
 4. Et voila on accéder au notre plat de temps 
 
-![image1](https://github.com/user-attachments/assets/bdbea3f9-39a3-475f-b723-1156851b24b4)
+![image1](htt
+![Capture d'écran 2024-11-23 223412](https://github.com/user-attachments/assets/e96aba31-40d5-4897-832b-35e5c90b6a14)
+ps://github.com/user-attachments/assets/bdbea3f9-39a3-475f-b723-1156851b24b4)
 
