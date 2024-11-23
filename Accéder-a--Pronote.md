@@ -6,7 +6,7 @@
 
 ![OIP](https://github.com/user-attachments/assets/457380d0-9c5a-4b52-b40a-08ef13cac617)
 
-    3. Vérifier que la câble RJ-45 est branche 
+3. Vérifier que la câble RJ-45 est branche 
 
 ![img_2363](https://github.com/user-attachments/assets/f3c07858-d039-415d-a81c-30f26a5a2a18)
 
@@ -18,6 +18,7 @@
 ![Images ](https://github.com/user-attachments/assets/d90c8123-eeb6-4be7-97d2-dd8e08778784)
 
 2.Taper au clavier "Google Chrome"
+
 3.Appuyer la touche "Entre"
 
 ## Étape 4 : Aller sur la plateforme Atrium 
@@ -37,7 +38,7 @@
 3. Clique sur bouton "Pronote "
 
 ![Capture d'écran 2024-11-23 223412](https://github.com/user-attachments/assets/e96aba31-40d5-4897-832b-35e5c90b6a14)
-ps://github.com/user-attachments/assets/bdbea3f9-39a3-475f-b723-1156851b24b4)
+
 
 4. Et voila on accéder au Pronote 
 
