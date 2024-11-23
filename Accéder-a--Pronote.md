@@ -36,12 +36,10 @@
 2. Renseigner vos indentification 
 3. Clique sur bouton "Pronote "
 
-
-![pronote-screen1](https://github.com/user-attachments/assets/c6242105-8204-449f-8f3a-a7c57202961e)
-
-4. Et voila on accéder au notre plat de temps 
-
-![image1](htt
 ![Capture d'écran 2024-11-23 223412](https://github.com/user-attachments/assets/e96aba31-40d5-4897-832b-35e5c90b6a14)
 ps://github.com/user-attachments/assets/bdbea3f9-39a3-475f-b723-1156851b24b4)
+
+4. Et voila on accéder au Pronote 
+
+![pronote-screen1](https://github.com/user-attachments/assets/c6242105-8204-449f-8f3a-a7c57202961e)
 
