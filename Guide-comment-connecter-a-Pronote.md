@@ -1,5 +1,5 @@
 
-# Tuto accéder a l'emploi du temps Pronote 
+# Tuto accéder a Pronote 
 ## Étape 1 : Allumer l'ordinateur 
 1. Vérifier que l'ordinateur est branche a la prise de courant .
 2. Appuyer sur le bouton "power"
