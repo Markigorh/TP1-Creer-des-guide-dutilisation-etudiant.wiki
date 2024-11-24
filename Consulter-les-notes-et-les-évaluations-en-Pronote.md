@@ -46,8 +46,10 @@
 
 ## Étape 6 : Accéder a les note de l'utilisateur et les évaluations 
 1. Clique a bouton "Notes" 
-![Capture d'écran 2024-11-24 015941](https://github.com/user-attachments/assets/597f9063-537e-47bf-90e8-3f476c3b1a1c)
+![Capture d'écran 2024-11-23 231808](https://github.com/user-attachments/assets/c32bde21-259d-4ff0-bd64-e38d552264a5)
 2. On a accéder a votre note de l'année scolaire 
 
 3. Clique sur bouton Compétences pour voir les évaluation  
 ![Capture d'écran 2024-11-23 231808](https://github.com/user-attachments/assets/dd168c3f-325e-43e6-a51a-d3ab763bd197)
+
+4. On a accède a la évaluation 
