@@ -44,12 +44,10 @@
 
 ![pronote-screen1](https://github.com/user-attachments/assets/c6242105-8204-449f-8f3a-a7c57202961e)
 
-## Étape 6 : Accéder a les note de l'utilisateur et les évaluations 
-1. Clique a bouton "Notes" 
+## Étape 6 : Accéder a ses absents 
+1. Survoler le bouton "Vie scolaire " 
 ![Capture d'écran 2024-11-23 231808](https://github.com/user-attachments/assets/c32bde21-259d-4ff0-bd64-e38d552264a5)
-2. On a accéder a votre note de l'année scolaire 
+2.Il faut clique a "l'emploi du temps "
+![Capture d'écran 2024-11-24 123457](https://github.com/user-attachments/assets/330b1306-a3d8-4eb4-b9f8-195530f59d03)
 
-3. Clique sur bouton Compétences pour voir les évaluation  
-![Capture d'écran 2024-11-23 231808](https://github.com/user-attachments/assets/dd168c3f-325e-43e6-a51a-d3ab763bd197)
-
-4. On a accède a la évaluation 
+3. En finale on a accéder a votre absence 
