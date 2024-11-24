@@ -53,4 +53,4 @@
 
 ![Capture d'écran 2024-11-24 123457](https://github.com/user-attachments/assets/330b1306-a3d8-4eb4-b9f8-195530f59d03)
 
-3. En finale on a accéder a votre absence 
+3. En fin on a accéder a votre absence 
