@@ -1,5 +1,5 @@
 
-# Tuto accéder a cahier de texte pour voir le travail a faire 
+# Tuto comment accéder a votre cahier de texte pour voir le travail a faire 
 ## Étape 1 : Allumer l'ordinateur 
 1. Vérifier que l'ordinateur est branche a la prise de courant .
 2. Appuyer sur le bouton "power"
