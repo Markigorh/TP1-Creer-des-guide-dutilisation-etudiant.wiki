@@ -46,8 +46,11 @@
 
 ## Étape 6 : Accéder a ses absents 
 1. Survoler le bouton "Vie scolaire " 
+
 ![Capture d'écran 2024-11-23 231808](https://github.com/user-attachments/assets/c32bde21-259d-4ff0-bd64-e38d552264a5)
+
 2.Il faut clique a "l'emploi du temps "
+
 ![Capture d'écran 2024-11-24 123457](https://github.com/user-attachments/assets/330b1306-a3d8-4eb4-b9f8-195530f59d03)
 
 3. En finale on a accéder a votre absence 
